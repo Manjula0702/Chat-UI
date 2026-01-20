@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Instagram Chat UI</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+}
+
+body{
+  background:#eef1f4;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.phone-border{
+  padding:4px;
+  border-radius:40px;
+  background:linear-gradient(180deg,#ff00cc,#ff8c00);
+}
+
+.phone{
+  width:390px;
+  height:760px;
+  background:#fff;
+  border-radius:36px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+
+.status{
+  height:30px;
+  padding:0 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-weight:600;
+  font-size:14px;
+}
+
+.header{
+  height:56px;
+  padding:0 14px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid #eee;
+}
+
+.header-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.back{font-size:24px}
+
+.header img{
+  width:34px;
+  height:34px;
+  border-radius:50%;
+}
+
+.header span{
+  font-weight:600;
+}
+
+.header-right{
+  display:flex;
+  gap:18px;
+  font-size:20px;
+}
+
+.chat{
+  flex:1;
+  padding:14px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.msg{
+  max-width:70%;
+  padding:10px 14px;
+  border-radius:22px;
+  font-size:14px;
+}
+
+.me{
+  background:#4f5dff;
+  color:#fff;
+  align-self:flex-end;
+}
+
+.friend{
+  background:#f1f1f1;
+  align-self:flex-start;
+}
+
+.image-box{
+  max-width:70%;
+  align-self:flex-start;
+}
+
+.image-box img{
+  width:100%;
+  border-radius:18px;
+}
+
+.input{
+  height:60px;
+  padding:0 12px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  border-top:1px solid #eee;
+}
+
+.input input{
+  flex:1;
+  padding:10px 14px;
+  border-radius:22px;
+  border:1px solid #ddd;
+  outline:none;
+}
+
+.icon{
+  font-size:22px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone-border">
+  <div class="phone">
+
+    <div class="status">
+      <span>6:51</span>
+      <span>📶 📡 🔋</span>
+    </div>
+
+    <div class="header">
+      <div class="header-left">
+        <div class="back">‹</div>
+        <img src="https://i.pravatar.cc/100?img=12">
+        <span>Adventure Squad</span>
+      </div>
+      <div class="header-right">
+        📞 🎥
+      </div>
+    </div>
+
+    <div class="chat">
+
+      <div class="msg me">Yeah it was</div>
+      <div class="msg me">That cliff jump was INSANE!!!</div>
+
+      <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+      </div>
+
+      <div class="msg friend">Next time open your 👀</div>
+      <div class="msg friend">The sun was in my eyes 😆</div>
+
+      <div class="msg me">Bonfires at night were my fave ❤️</div>
+
+    </div>
+
+    <div class="input">
+      <span class="icon">📷</span>
+      <input type="text" placeholder="Message…">
+      <span class="icon">🎤</span>
+      <span class="icon">➕</span>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
